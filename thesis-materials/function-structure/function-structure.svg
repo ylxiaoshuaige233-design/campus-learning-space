@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1300" viewBox="0 0 1600 1300" font-family="'Microsoft YaHei','PingFang SC','Segoe UI',Arial,sans-serif">
+<rect width="1600" height="1300" fill="#ffffff"/>
+<text x="40" y="46" font-size="24" font-weight="bold" fill="#0b1220" text-anchor="start">校园学习空间服务平台 · 系统功能结构</text>
+<text x="40" y="72" font-size="13" font-weight="normal" fill="#64748b" text-anchor="start">按实际实现的八大业务模块划分，方括号标注可使用角色：管=管理员、师=教师、生=学生</text>
+<text x="1560" y="46" font-size="12" font-weight="normal" fill="#94a3b8" text-anchor="end">2026-11</text>
+<line x1="40" y1="88" x2="1560" y2="88" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="600" y="104" width="400" height="54" rx="8" fill="#eaf1ff" stroke="#cbd5e1" stroke-width="1.6"/>
+<rect x="600" y="104" width="5" height="54" rx="2.5" fill="#2f6fed"/>
+<text x="800" y="137" font-size="18" font-weight="bold" fill="#0f172a" text-anchor="middle">校园学习空间服务平台</text>
+<line x1="800" y1="158" x2="800" y2="180" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="235" y1="180" x2="1365" y2="180" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="232" y1="180" x2="232" y2="200" stroke="#94a3b8" stroke-width="1.4"/>
+<rect x="60" y="200" width="350" height="272" rx="8" fill="#fff" stroke="#2f6fed" stroke-width="1.6"/>
+<rect x="60" y="200" width="350" height="38" rx="8" fill="#2f6fed"/>
+<rect x="60" y="226" width="350" height="12" fill="#2f6fed"/>
+<text x="235" y="224" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">1. 自习座位预约</text>
+<text x="76" y="262" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[生/师] 座位面板与可用状态</text>
+<text x="76" y="286" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[生/师] 预约规则、日期与时段</text>
+<text x="76" y="310" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[生/师] 提交预约 / 取消预约</text>
+<text x="76" y="334" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[生/师] 到场签到（限签到期限）</text>
+<text x="76" y="358" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[生/师] 暂离、返回、提前结束</text>
+<text x="76" y="382" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[系统] 超时未签到 / 暂离超时自动释放</text>
+<text x="76" y="440" font-size="11.5" font-weight="bold" fill="#2f6fed" text-anchor="start">可用角色：学生 · 教师</text>
+<text x="76" y="459" font-size="10.5" font-weight="normal" fill="#94a3b8" text-anchor="start">对应接口与页面均已在系统中实现</text>
+<line x1="617" y1="180" x2="617" y2="200" stroke="#94a3b8" stroke-width="1.4"/>
+<rect x="445" y="200" width="350" height="272" rx="8" fill="#fff" stroke="#16a34a" stroke-width="1.6"/>
+<rect x="445" y="200" width="350" height="38" rx="8" fill="#16a34a"/>
+<rect x="445" y="226" width="350" height="12" fill="#16a34a"/>
+<text x="620" y="224" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">2. 课堂扫码签到</text>
+<text x="461" y="262" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[师] 我的课程 / 教学班 / 课次</text>
+<text x="461" y="286" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[师] 创建签到任务与动态二维码</text>
+<text x="461" y="310" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[师] 结束签到、请假与补签审核</text>
+<text x="461" y="334" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[生] 扫码进入 H5 并提交签到</text>
+<text x="461" y="358" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[生] 迟到判定、请假、补签申请</text>
+<text x="461" y="382" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[系统] 任务到期关闭并生成缺勤</text>
+<text x="461" y="440" font-size="11.5" font-weight="bold" fill="#16a34a" text-anchor="start">可用角色：教师 · 学生</text>
+<text x="461" y="459" font-size="10.5" font-weight="normal" fill="#94a3b8" text-anchor="start">对应接口与页面均已在系统中实现</text>
+<line x1="1002" y1="180" x2="1002" y2="200" stroke="#94a3b8" stroke-width="1.4"/>
+<rect x="830" y="200" width="350" height="272" rx="8" fill="#fff" stroke="#d97706" stroke-width="1.6"/>
+<rect x="830" y="200" width="350" height="38" rx="8" fill="#d97706"/>
+<rect x="830" y="226" width="350" height="12" fill="#d97706"/>
+<text x="1005" y="224" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">3. 教室预约</text>
+<text x="846" y="262" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[师] 按日期时段查可用房间</text>
+<text x="846" y="286" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[师] 提交申请、查看我的申请</text>
+<text x="846" y="310" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[师] 取消待审核 / 待使用申请</text>
+<text x="846" y="334" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 申请列表、详情与审核</text>
+<text x="846" y="358" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 审核通过写入房间占用</text>
+<text x="846" y="382" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 占用视图、超时未到场释放</text>
+<text x="846" y="440" font-size="11.5" font-weight="bold" fill="#d97706" text-anchor="start">可用角色：教师 · 管理员</text>
+<text x="846" y="459" font-size="10.5" font-weight="normal" fill="#94a3b8" text-anchor="start">对应接口与页面均已在系统中实现</text>
+<line x1="1387" y1="180" x2="1387" y2="200" stroke="#94a3b8" stroke-width="1.4"/>
+<rect x="1215" y="200" width="350" height="272" rx="8" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="1215" y="200" width="350" height="38" rx="8" fill="#7c3aed"/>
+<rect x="1215" y="226" width="350" height="12" fill="#7c3aed"/>
+<text x="1390" y="224" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">4. 学习活动管理</text>
+<text x="1231" y="262" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[师] 发布活动并占用房间</text>
+<text x="1231" y="286" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[师] 报名审核、取消活动</text>
+<text x="1231" y="310" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[师] 创建活动签到任务</text>
+<text x="1231" y="334" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[生] 浏览活动、报名 / 取消报名</text>
+<text x="1231" y="358" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[生] 活动签到、提交文字反馈</text>
+<text x="1231" y="382" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[系统] 活动状态与签到任务状态流转</text>
+<text x="1231" y="440" font-size="11.5" font-weight="bold" fill="#7c3aed" text-anchor="start">可用角色：教师 · 学生</text>
+<text x="1231" y="459" font-size="10.5" font-weight="normal" fill="#94a3b8" text-anchor="start">对应接口与页面均已在系统中实现</text>
+<line x1="232" y1="180" x2="232" y2="500" stroke="#94a3b8" stroke-width="1.4"/>
+<rect x="60" y="500" width="350" height="272" rx="8" fill="#fff" stroke="#0e7490" stroke-width="1.6"/>
+<rect x="60" y="500" width="350" height="38" rx="8" fill="#0e7490"/>
+<rect x="60" y="526" width="350" height="12" fill="#0e7490"/>
+<text x="235" y="524" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">5. 设备借还管理</text>
+<text x="76" y="562" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 设备台账、新增、编辑</text>
+<text x="76" y="586" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 库存调整与变化流水</text>
+<text x="76" y="610" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[生/师] 借用申请、取消申请</text>
+<text x="76" y="634" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 审核、领取登记、归还验收</text>
+<text x="76" y="658" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[系统] 锁定超时释放为 EXPIRED</text>
+<text x="76" y="682" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[系统] 逾期写入 EQUIPMENT_OVERDUE</text>
+<text x="76" y="740" font-size="11.5" font-weight="bold" fill="#0e7490" text-anchor="start">可用角色：管理员 · 教师 · 学生</text>
+<text x="76" y="759" font-size="10.5" font-weight="normal" fill="#94a3b8" text-anchor="start">对应接口与页面均已在系统中实现</text>
+<line x1="617" y1="180" x2="617" y2="500" stroke="#94a3b8" stroke-width="1.4"/>
+<rect x="445" y="500" width="350" height="272" rx="8" fill="#fff" stroke="#dc2626" stroke-width="1.6"/>
+<rect x="445" y="500" width="350" height="38" rx="8" fill="#dc2626"/>
+<rect x="445" y="526" width="350" height="12" fill="#dc2626"/>
+<text x="620" y="524" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">6. 信用管理</text>
+<text x="461" y="562" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[生/师] 本人信用概览与事件列表</text>
+<text x="461" y="586" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[生/师] 事件详情、提交申诉</text>
+<text x="461" y="610" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 全部信用事件与筛选</text>
+<text x="461" y="634" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 信用处置（分值 / 限制期）</text>
+<text x="461" y="658" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 申诉审核与撤销处置</text>
+<text x="461" y="682" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[系统] 座位超时、设备逾期生成事件</text>
+<text x="461" y="740" font-size="11.5" font-weight="bold" fill="#dc2626" text-anchor="start">可用角色：管理员 · 教师 · 学生</text>
+<text x="461" y="759" font-size="10.5" font-weight="normal" fill="#94a3b8" text-anchor="start">对应接口与页面均已在系统中实现</text>
+<line x1="1002" y1="180" x2="1002" y2="500" stroke="#94a3b8" stroke-width="1.4"/>
+<rect x="830" y="500" width="350" height="272" rx="8" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<rect x="830" y="500" width="350" height="38" rx="8" fill="#475569"/>
+<rect x="830" y="526" width="350" height="12" fill="#475569"/>
+<text x="1005" y="524" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">7. 报修管理</text>
+<text x="846" y="562" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[生/师] 提交报修（房间/座位/设备）</text>
+<text x="846" y="586" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[生/师] 我的工单与详情</text>
+<text x="846" y="610" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 全部工单与状态计数</text>
+<text x="846" y="634" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 受理、追加处理说明</text>
+<text x="846" y="658" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 完成维修、关闭工单</text>
+<text x="846" y="682" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[系统] 全程写入处理进度</text>
+<text x="846" y="740" font-size="11.5" font-weight="bold" fill="#475569" text-anchor="start">可用角色：管理员 · 教师 · 学生</text>
+<text x="846" y="759" font-size="10.5" font-weight="normal" fill="#94a3b8" text-anchor="start">对应接口与页面均已在系统中实现</text>
+<line x1="1387" y1="180" x2="1387" y2="500" stroke="#94a3b8" stroke-width="1.4"/>
+<rect x="1215" y="500" width="350" height="272" rx="8" fill="#fff" stroke="#0891b2" stroke-width="1.6"/>
+<rect x="1215" y="500" width="350" height="38" rx="8" fill="#0891b2"/>
+<rect x="1215" y="526" width="350" height="12" fill="#0891b2"/>
+<text x="1390" y="524" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">8. 通知与数据统计</text>
+<text x="1231" y="562" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 公告创建、编辑、发布、下架</text>
+<text x="1231" y="586" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[全体] 查看已发布公告</text>
+<text x="1231" y="610" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[全体] 个人通知、已读 / 全部已读</text>
+<text x="1231" y="634" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[全体] 未读数量角标</text>
+<text x="1231" y="658" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 用户与 7 类业务统计总览</text>
+<text x="1231" y="682" font-size="11.6" font-weight="normal" fill="#334155" text-anchor="start">[管] 日期范围、近 7 天趋势</text>
+<text x="1231" y="740" font-size="11.5" font-weight="bold" fill="#0891b2" text-anchor="start">可用角色：管理员 · 教师 · 学生</text>
+<text x="1231" y="759" font-size="10.5" font-weight="normal" fill="#94a3b8" text-anchor="start">对应接口与页面均已在系统中实现</text>
+<text x="60" y="830" font-size="16" font-weight="bold" fill="#0f172a" text-anchor="start">三个角色的功能使用范围</text>
+<rect x="60" y="848" width="470" height="300" rx="8" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<rect x="60" y="848" width="470" height="36" rx="8" fill="#475569"/>
+<rect x="60" y="872" width="470" height="12" fill="#475569"/>
+<text x="295" y="872" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">管理员 ADMIN</text>
+<circle cx="82" cy="904" r="3.2" fill="#475569"/>
+<text x="96" y="908" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">账号与空间资源查看</text>
+<circle cx="82" cy="936" r="3.2" fill="#475569"/>
+<text x="96" y="940" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">教室预约审核与占用视图</text>
+<circle cx="82" cy="968" r="3.2" fill="#475569"/>
+<text x="96" y="972" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">设备台账、库存、审核、收发</text>
+<circle cx="82" cy="1000" r="3.2" fill="#475569"/>
+<text x="96" y="1004" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">信用事件处置与申诉审核</text>
+<circle cx="82" cy="1032" r="3.2" fill="#475569"/>
+<text x="96" y="1036" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">报修受理、维修、完成、关闭</text>
+<circle cx="82" cy="1064" r="3.2" fill="#475569"/>
+<text x="96" y="1068" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">公告管理（创建/发布/下架）</text>
+<circle cx="82" cy="1096" r="3.2" fill="#475569"/>
+<text x="96" y="1100" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">全局数据统计与趋势</text>
+<rect x="560" y="848" width="470" height="300" rx="8" fill="#fff" stroke="#2f6fed" stroke-width="1.6"/>
+<rect x="560" y="848" width="470" height="36" rx="8" fill="#2f6fed"/>
+<rect x="560" y="872" width="470" height="12" fill="#2f6fed"/>
+<text x="795" y="872" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">教师 TEACHER</text>
+<circle cx="582" cy="904" r="3.2" fill="#2f6fed"/>
+<text x="596" y="908" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">自习座位预约与签到</text>
+<circle cx="582" cy="936" r="3.2" fill="#2f6fed"/>
+<text x="596" y="940" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">我的课程、课次、发起扫码签到</text>
+<circle cx="582" cy="968" r="3.2" fill="#2f6fed"/>
+<text x="596" y="972" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">请假与补签审核</text>
+<circle cx="582" cy="1000" r="3.2" fill="#2f6fed"/>
+<text x="596" y="1004" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">教室预约申请与取消</text>
+<circle cx="582" cy="1032" r="3.2" fill="#2f6fed"/>
+<text x="596" y="1036" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">活动发布、报名审核、活动签到</text>
+<circle cx="582" cy="1064" r="3.2" fill="#2f6fed"/>
+<text x="596" y="1068" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">设备借用申请与归还查看</text>
+<circle cx="582" cy="1096" r="3.2" fill="#2f6fed"/>
+<text x="596" y="1100" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">本人信用与申诉、报修</text>
+<rect x="1060" y="848" width="470" height="300" rx="8" fill="#fff" stroke="#16a34a" stroke-width="1.6"/>
+<rect x="1060" y="848" width="470" height="36" rx="8" fill="#16a34a"/>
+<rect x="1060" y="872" width="470" height="12" fill="#16a34a"/>
+<text x="1295" y="872" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle">学生 STUDENT</text>
+<circle cx="1082" cy="904" r="3.2" fill="#16a34a"/>
+<text x="1096" y="908" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">自习座位预约全流程</text>
+<circle cx="1082" cy="936" r="3.2" fill="#16a34a"/>
+<text x="1096" y="940" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">扫码签到、请假、补签申请</text>
+<circle cx="1082" cy="968" r="3.2" fill="#16a34a"/>
+<text x="1096" y="972" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">活动浏览、报名、签到、反馈</text>
+<circle cx="1082" cy="1000" r="3.2" fill="#16a34a"/>
+<text x="1096" y="1004" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">设备借用申请与取消</text>
+<circle cx="1082" cy="1032" r="3.2" fill="#16a34a"/>
+<text x="1096" y="1036" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">本人信用事件与申诉</text>
+<circle cx="1082" cy="1064" r="3.2" fill="#16a34a"/>
+<text x="1096" y="1068" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">提交报修与查看进度</text>
+<circle cx="1082" cy="1096" r="3.2" fill="#16a34a"/>
+<text x="1096" y="1100" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">公告与个人通知、已读</text>
+<rect x="60" y="1170" width="1470" height="52" rx="6" fill="#f8fafc" stroke="#dbe4ee" stroke-width="1"/>
+<text x="72" y="1192" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">说明：图中仅列出当前代码中已实现的入口与能力，未包含规划中的 Excel 导出、群发通知、WebSocket 实时推送、复杂 BI 等范围外功能。</text>
+<text x="72" y="1209" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">座位预约按实际代码允许 STUDENT 与 TEACHER 两种角色；教室预约仅教师申请、管理员审核；信用与报修对教师和学生均开放。</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1420" viewBox="0 0 1400 1420" font-family="'Microsoft YaHei','PingFang SC','Segoe UI',Arial,sans-serif">
+<rect width="1400" height="1420" fill="#ffffff"/>
+<text x="40" y="46" font-size="24" font-weight="bold" fill="#0b1220" text-anchor="start">业务流程图 4 · 教室预约申请与管理员审核</text>
+<text x="40" y="72" font-size="13" font-weight="normal" fill="#64748b" text-anchor="start">申请不占房；审核通过才写入 room_occupation；到场与释放由状态和定时任务推进</text>
+<text x="1360" y="46" font-size="12" font-weight="normal" fill="#94a3b8" text-anchor="end">依据 service/impl 与 task 实际代码</text>
+<line x1="40" y1="88" x2="1360" y2="88" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="380" y="120" width="500" height="74" rx="8" fill="#fff" stroke="#2f6fed" stroke-width="1.6"/>
+<rect x="380" y="120" width="5" height="74" rx="2.5" fill="#2f6fed"/>
+<text x="398" y="150" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="start">教师查询可用房间</text>
+<text x="398" y="170" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">GET /room-reservations/available-rooms</text>
+<text x="398" y="186" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">按日期、时段、人数、楼栋、类型过滤</text>
+<rect x="380" y="212" width="500" height="74" rx="8" fill="#fff" stroke="#2f6fed" stroke-width="1.6"/>
+<rect x="380" y="212" width="5" height="74" rx="2.5" fill="#2f6fed"/>
+<text x="398" y="242" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="start">提交预约申请</text>
+<text x="398" y="262" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">POST /api/room-reservations</text>
+<text x="398" y="278" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">roomId、reserveDate、start/end、peopleCount、purpose</text>
+<rect x="380" y="304" width="500" height="74" rx="8" fill="#fff" stroke="#d97706" stroke-width="1.6"/>
+<rect x="380" y="304" width="5" height="74" rx="2.5" fill="#d97706"/>
+<text x="398" y="334" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="start">写入 PENDING</text>
+<text x="398" y="354" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">room_reservation.status=PENDING</text>
+<text x="398" y="370" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">此时不占用房间，可被其他申请竞争</text>
+<rect x="380" y="396" width="500" height="74" rx="8" fill="#fff" stroke="#16a34a" stroke-width="1.6"/>
+<rect x="380" y="396" width="5" height="74" rx="2.5" fill="#16a34a"/>
+<text x="398" y="426" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="start">管理员查看与审核</text>
+<text x="398" y="446" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">GET /api/admin/room-reservations</text>
+<text x="398" y="462" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">详情确认后 POST /{id}/review</text>
+<polygon points="630,494 780,540 630,586 480,540" fill="#fff5e6" stroke="#d97706" stroke-width="1.8"/>
+<text x="630" y="544" font-size="12" font-weight="bold" fill="#7c2d12" text-anchor="middle">审核通过？</text>
+<rect x="380" y="620" width="500" height="74" rx="8" fill="#fff" stroke="#16a34a" stroke-width="1.6"/>
+<rect x="380" y="620" width="5" height="74" rx="2.5" fill="#16a34a"/>
+<text x="398" y="650" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="start">通过：写入房间占用</text>
+<text x="398" y="670" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">status=APPROVED</text>
+<text x="398" y="686" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">room_occupation(source_type=ROOM_RESERVATION)</text>
+<text x="398" y="702" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">写 arrive_deadline 并发送通知</text>
+<rect x="380" y="712" width="500" height="74" rx="8" fill="#fff" stroke="#dc2626" stroke-width="1.6"/>
+<rect x="380" y="712" width="5" height="74" rx="2.5" fill="#dc2626"/>
+<text x="398" y="742" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="start">驳回：REJECTED</text>
+<text x="398" y="762" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">写入 reject_reason 与 reviewer_id</text>
+<text x="398" y="778" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">同一事务发送审核通知</text>
+<rect x="380" y="804" width="500" height="74" rx="8" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="380" y="804" width="5" height="74" rx="2.5" fill="#7c3aed"/>
+<text x="398" y="834" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="start">到场确认 → ARRIVED</text>
+<text x="398" y="854" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">管理员登记到场时间与操作人</text>
+<text x="398" y="870" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">未到场由 RoomReservationReleaseJob 释放</text>
+<rect x="380" y="896" width="500" height="74" rx="8" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="380" y="896" width="5" height="74" rx="2.5" fill="#7c3aed"/>
+<text x="398" y="926" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="start">结束 → FINISHED</text>
+<text x="398" y="946" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">写入 actual_end_time</text>
+<text x="398" y="962" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">释放房间占用</text>
+<rect x="380" y="988" width="500" height="74" rx="8" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="380" y="988" width="5" height="74" rx="2.5" fill="#7c3aed"/>
+<text x="398" y="1018" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="start">申请人取消 → CANCELLED</text>
+<text x="398" y="1038" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">仅未开始且可取消状态</text>
+<text x="398" y="1054" font-size="11" font-weight="normal" fill="#475569" text-anchor="start">释放已写入的占用</text>
+<line x1="630" y1="194" x2="630" y2="212" stroke="#94a3b8" stroke-width="1.8"/>
+<polygon points="630.0,212.0 625.2,204.4 634.8,204.4" fill="#94a3b8"/>
+<line x1="630" y1="286" x2="630" y2="304" stroke="#94a3b8" stroke-width="1.8"/>
+<polygon points="630.0,304.0 625.2,296.4 634.8,296.4" fill="#94a3b8"/>
+<line x1="630" y1="378" x2="630" y2="396" stroke="#94a3b8" stroke-width="1.8"/>
+<polygon points="630.0,396.0 625.2,388.4 634.8,388.4" fill="#94a3b8"/>
+<line x1="630" y1="470" x2="630" y2="494" stroke="#94a3b8" stroke-width="1.8"/>
+<polygon points="630.0,494.0 625.2,486.4 634.8,486.4" fill="#94a3b8"/>
+<line x1="630" y1="586" x2="630" y2="620" stroke="#94a3b8" stroke-width="1.8"/>
+<polygon points="630.0,620.0 625.2,612.4 634.8,612.4" fill="#94a3b8"/>
+<text x="642" y="602" font-size="11" font-weight="normal" fill="#64748b" text-anchor="start">是</text>
+<line x1="630" y1="694" x2="630" y2="804" stroke="#94a3b8" stroke-width="1.8"/>
+<polygon points="630.0,804.0 625.2,796.4 634.8,796.4" fill="#94a3b8"/>
+<text x="642" y="749" font-size="11" font-weight="normal" fill="#64748b" text-anchor="start">按时到场</text>
+<line x1="630" y1="878" x2="630" y2="896" stroke="#94a3b8" stroke-width="1.8"/>
+<polygon points="630.0,896.0 625.2,888.4 634.8,888.4" fill="#94a3b8"/>
+<line x1="630" y1="970" x2="630" y2="988" stroke="#94a3b8" stroke-width="1.8"/>
+<polygon points="630.0,988.0 625.2,980.4 634.8,980.4" fill="#94a3b8"/>
+<line x1="780" y1="540" x2="372" y2="749" stroke="#dc2626" stroke-width="1.8"/>
+<polygon points="372.0,749.0 376.6,741.2 381.0,749.8" fill="#dc2626"/>
+<text x="798" y="532" font-size="11" font-weight="normal" fill="#dc2626" text-anchor="middle">否</text>
+<rect x="60" y="1120" width="1280" height="69" rx="6" fill="#f8fafc" stroke="#dbe4ee" stroke-width="1"/>
+<text x="72" y="1142" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">并发与唯一性：uk_room_slot(room_id, occupy_date, slot_index) 保证同一房间同一时段只有一条占用；两个申请同时获批时，后提交者写入失败并回滚，不会出现重复占用。</text>
+<text x="72" y="1159" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">状态流转：PENDING → APPROVED / REJECTED；APPROVED → ARRIVED → FINISHED；PENDING / APPROVED → CANCELLED；未按时到场 → RELEASED。</text>
+<text x="72" y="1176" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">审核通过、驳回均写入 notification（category=RESERVATION），与业务状态更新同一事务。</text>
+</svg>

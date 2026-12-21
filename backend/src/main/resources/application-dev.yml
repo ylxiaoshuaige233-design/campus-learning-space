@@ -1,0 +1,19 @@
+# 开发环境配置
+spring:
+  # 开发期打开 SQL 日志，便于确认 Mapper 是否真正执行
+  datasource:
+    hikari:
+      maximum-pool-size: 5
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+logging:
+  level:
+    com.campus.learning.space.mapper: debug
+
+jwt:
+  # 开发环境也从环境变量 JWT_SECRET 读取；未配置时启动生成随机密钥，重启后旧令牌失效。
+  # 禁止在配置文件中写入真实生产密钥。
+  secret: ${JWT_SECRET:}

@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+target/
+dist/
+build/
+out/
+*.class
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+application-local.yml
+application-local.yaml
+application-local.properties
+
+# IDE and local tool caches
+.idea/
+.vscode/
+.trae/
+.screenshots/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local runtime uploads
+uploads/

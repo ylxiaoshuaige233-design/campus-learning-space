@@ -1,0 +1,59 @@
+server:
+  port: 8080
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+
+spring:
+  application:
+    name: campus-learning-space
+  profiles:
+    active: dev
+  jackson:
+    time-zone: Asia/Shanghai
+    default-property-inclusion: non_null
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    # 数据库固定为 campus_learning_space，字符集 utf8mb4
+    url: jdbc:mysql://127.0.0.1:3306/campus_learning_space?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+    username: root
+    # 密码只从环境变量读取，不写入代码和配置文件；未设置时为空串，应用仍可启动但 /api/health/db 会报错
+    password: ${DB_PASSWORD:}
+    hikari:
+      pool-name: CampusHikariPool
+      minimum-idle: 2
+      maximum-pool-size: 10
+      connection-timeout: 5000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+      # -1 表示启动时不强制建立连接，避免 MySQL 未就绪时应用直接退出；
+      # 首次真正访问数据库时若失败会抛异常，由全局异常处理返回 503
+      initialization-fail-timeout: -1
+
+mybatis-plus:
+  # 没有 XML 映射文件时不报错；后续新增 XML 统一放在 resources/mapper 下
+  mapper-locations: classpath*:/mapper/**/*.xml
+  type-aliases-package: com.campus.learning.space.entity
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.slf4j.Slf4jImpl
+  global-config:
+    banner: false
+    db-config:
+      # 全库主键为 BIGINT AUTO_INCREMENT，与 database-design.md 一致
+      id-type: auto
+      table-underline: true
+
+logging:
+  level:
+    root: info
+    com.campus.learning.space: debug
+
+jwt:
+  # 从环境变量 JWT_SECRET 读取；未配置时启动时生成随机密钥，重启后旧令牌全部失效
+  secret: ${JWT_SECRET:}
+  # 令牌有效期（分钟）
+  expire-minutes: 120
+  issuer: campus-learning-space

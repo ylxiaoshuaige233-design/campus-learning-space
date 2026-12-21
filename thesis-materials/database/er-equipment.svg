@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="840" viewBox="0 0 1400 840" font-family="'Microsoft YaHei','PingFang SC','Segoe UI',Arial,sans-serif">
+<rect width="1400" height="840" fill="#ffffff"/>
+<text x="40" y="46" font-size="24" font-weight="bold" fill="#0b1220" text-anchor="start">ER 图 · 设备借还域</text>
+<text x="40" y="72" font-size="13" font-weight="normal" fill="#64748b" text-anchor="start">设备台账四类数量之和恒等于 total_qty（CHECK 约束）；借用与库存流水共同构成可追溯账本</text>
+<text x="1360" y="46" font-size="12" font-weight="normal" fill="#94a3b8" text-anchor="end">依据 information_schema 实际外键</text>
+<line x1="40" y1="88" x2="1360" y2="88" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="60" y="100" width="64" height="20" rx="10" fill="#fff7e6" stroke="#f0c36d" stroke-width="1"/>
+<text x="92" y="114" font-size="10" font-weight="bold" fill="#a16207" text-anchor="middle">PK 主键</text>
+<rect x="134" y="100" width="64" height="20" rx="10" fill="#eef4ff" stroke="#a9c2ff" stroke-width="1"/>
+<text x="166" y="114" font-size="10" font-weight="bold" fill="#1d4ed8" text-anchor="middle">FK 外键</text>
+<line x1="214" y1="110" x2="274" y2="110" stroke="#64748b" stroke-width="2"/>
+<text x="280" y="114" font-size="10.5" font-weight="normal" fill="#64748b" text-anchor="start">物理外键关系</text>
+<line x1="374" y1="110" x2="434" y2="110" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="440" y="114" font-size="10.5" font-weight="normal" fill="#64748b" text-anchor="start">逻辑引用（无物理外键）</text>
+<rect x="60" y="140" width="250" height="152" rx="6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<rect x="60" y="140" width="250" height="30" rx="6" fill="#2f6fed"/>
+<rect x="60" y="162" width="250" height="8" fill="#2f6fed"/>
+<text x="185" y="160" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">sys_user</text>
+<rect x="68" y="173" width="30" height="16" rx="8" fill="#fff7e6" stroke="#f0c36d" stroke-width="1"/>
+<text x="83" y="185" font-size="9" font-weight="bold" fill="#a16207" text-anchor="middle">PK</text>
+<text x="104" y="185" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">id</text>
+<rect x="68" y="192" width="30" height="16" rx="8" fill="#eef4ff" stroke="#a9c2ff" stroke-width="1"/>
+<text x="83" y="204" font-size="9" font-weight="bold" fill="#1d4ed8" text-anchor="middle">FK</text>
+<text x="104" y="204" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">role_id</text>
+<text x="104" y="223" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">username</text>
+<text x="104" y="242" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">real_name</text>
+<text x="104" y="261" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">user_no</text>
+<text x="104" y="280" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">status</text>
+<rect x="60" y="430" width="280" height="190" rx="6" fill="#fff" stroke="#d97706" stroke-width="1.8"/>
+<rect x="60" y="430" width="280" height="30" rx="6" fill="#d97706"/>
+<rect x="60" y="452" width="280" height="8" fill="#d97706"/>
+<text x="200" y="450" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">equipment</text>
+<rect x="68" y="463" width="30" height="16" rx="8" fill="#fff7e6" stroke="#f0c36d" stroke-width="1"/>
+<text x="83" y="475" font-size="9" font-weight="bold" fill="#a16207" text-anchor="middle">PK</text>
+<text x="104" y="475" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">id</text>
+<text x="104" y="494" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">name / category</text>
+<text x="104" y="513" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">total_qty</text>
+<text x="104" y="532" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">available_qty</text>
+<text x="104" y="551" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">locked_qty</text>
+<text x="104" y="570" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">borrowed_qty</text>
+<text x="104" y="589" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">repairing_qty</text>
+<text x="104" y="608" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">status</text>
+<rect x="500" y="160" width="360" height="228" rx="6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<rect x="500" y="160" width="360" height="30" rx="6" fill="#2f6fed"/>
+<rect x="500" y="182" width="360" height="8" fill="#2f6fed"/>
+<text x="680" y="180" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">equipment_borrow</text>
+<rect x="508" y="193" width="30" height="16" rx="8" fill="#fff7e6" stroke="#f0c36d" stroke-width="1"/>
+<text x="523" y="205" font-size="9" font-weight="bold" fill="#a16207" text-anchor="middle">PK</text>
+<text x="544" y="205" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">id</text>
+<rect x="508" y="212" width="30" height="16" rx="8" fill="#eef4ff" stroke="#a9c2ff" stroke-width="1"/>
+<text x="523" y="224" font-size="9" font-weight="bold" fill="#1d4ed8" text-anchor="middle">FK</text>
+<text x="544" y="224" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">equipment_id</text>
+<rect x="508" y="231" width="30" height="16" rx="8" fill="#eef4ff" stroke="#a9c2ff" stroke-width="1"/>
+<text x="523" y="243" font-size="9" font-weight="bold" fill="#1d4ed8" text-anchor="middle">FK</text>
+<text x="544" y="243" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">applicant_id</text>
+<text x="544" y="262" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">quantity</text>
+<text x="544" y="281" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">status</text>
+<rect x="508" y="288" width="30" height="16" rx="8" fill="#eef4ff" stroke="#a9c2ff" stroke-width="1"/>
+<text x="523" y="300" font-size="9" font-weight="bold" fill="#1d4ed8" text-anchor="middle">FK</text>
+<text x="544" y="300" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">reviewer_id</text>
+<text x="544" y="319" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">lock_expire_time</text>
+<text x="544" y="338" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">pickup_time / due_time</text>
+<text x="544" y="357" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">return_time</text>
+<text x="544" y="376" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">overdue_flag</text>
+<rect x="980" y="380" width="340" height="209" rx="6" fill="#fff" stroke="#16a34a" stroke-width="1.8"/>
+<rect x="980" y="380" width="340" height="30" rx="6" fill="#16a34a"/>
+<rect x="980" y="402" width="340" height="8" fill="#16a34a"/>
+<text x="1150" y="400" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">equipment_stock_log</text>
+<rect x="988" y="413" width="30" height="16" rx="8" fill="#fff7e6" stroke="#f0c36d" stroke-width="1"/>
+<text x="1003" y="425" font-size="9" font-weight="bold" fill="#a16207" text-anchor="middle">PK</text>
+<text x="1024" y="425" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">id</text>
+<rect x="988" y="432" width="30" height="16" rx="8" fill="#eef4ff" stroke="#a9c2ff" stroke-width="1"/>
+<text x="1003" y="444" font-size="9" font-weight="bold" fill="#1d4ed8" text-anchor="middle">FK</text>
+<text x="1024" y="444" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">equipment_id</text>
+<rect x="988" y="451" width="30" height="16" rx="8" fill="#eef4ff" stroke="#a9c2ff" stroke-width="1"/>
+<text x="1003" y="463" font-size="9" font-weight="bold" fill="#1d4ed8" text-anchor="middle">FK</text>
+<text x="1024" y="463" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">borrow_id</text>
+<text x="1024" y="482" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">change_type</text>
+<text x="1024" y="501" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">quantity</text>
+<text x="1024" y="520" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">available_after</text>
+<text x="1024" y="539" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">locked_after / borrowed_after</text>
+<text x="1024" y="558" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">repairing_after</text>
+<rect x="988" y="565" width="30" height="16" rx="8" fill="#eef4ff" stroke="#a9c2ff" stroke-width="1"/>
+<text x="1003" y="577" font-size="9" font-weight="bold" fill="#1d4ed8" text-anchor="middle">FK</text>
+<text x="1024" y="577" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">operator_id</text>
+<line x1="310" y1="216" x2="500" y2="274" stroke="#64748b" stroke-width="1.8"/>
+<polygon points="500.0,274.0 491.3,276.4 494.1,267.2" fill="#64748b"/>
+<text x="390" y="200" font-size="10.5" font-weight="normal" fill="#64748b" text-anchor="middle">applicant 1:N</text>
+<line x1="340" y1="525" x2="500" y2="274" stroke="#64748b" stroke-width="1.8"/>
+<polygon points="500.0,274.0 500.0,283.0 491.8,277.8" fill="#64748b"/>
+<text x="415" y="520" font-size="10.5" font-weight="normal" fill="#64748b" text-anchor="middle">1:N</text>
+<line x1="860" y1="274" x2="980" y2="484.5" stroke="#64748b" stroke-width="1.8"/>
+<polygon points="980.0,484.5 972.0,480.3 980.4,475.5" fill="#64748b"/>
+<text x="905" y="420" font-size="10.5" font-weight="normal" fill="#64748b" text-anchor="middle">borrow_id 1:N</text>
+<polyline points="340,525 920,580 920,484 980,484.5" fill="none" stroke="#64748b" stroke-width="1.8"/>
+<polygon points="980.0,484.5 972.4,489.3 972.4,479.6" fill="#64748b"/>
+<text x="935" y="570" font-size="10.5" font-weight="normal" fill="#64748b" text-anchor="middle">equipment_id</text>
+<polyline points="60,216 30,216 30,700 1150,700 1150,589" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6 5"/>
+<polygon points="1150.0,589.0 1154.8,596.6 1145.2,596.6" fill="#dc2626"/>
+<text x="700" y="692" font-size="10.5" font-weight="normal" fill="#64748b" text-anchor="middle">operator_id 1:N</text>
+<rect x="60" y="740" width="1280" height="86" rx="6" fill="#f8fafc" stroke="#dbe4ee" stroke-width="1"/>
+<text x="72" y="762" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">CHECK：available_qty + locked_qty + borrowed_qty + repairing_qty = total_qty，且各项非负、total_qty &gt; 0。</text>
+<text x="72" y="779" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">借用状态：PENDING → APPROVED / REJECTED；APPROVED → BORROWED（领取）→ RETURNED（归还）；APPROVED 未领取超时 → EXPIRED；PENDING / APPROVED → CANCELLED。</text>
+<text x="72" y="796" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">库存变化流水 change_type = LOCK / RELEASE_LOCK / PICKUP / RETURN / TO_REPAIR / RESTORE，只追加不修改。</text>
+<text x="72" y="813" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">逾期由 EquipmentStatusJob 条件更新 overdue_flag 0→1，并写入 credit_event(EQUIPMENT_OVERDUE)，uk_credit_source 保证只写一次。</text>
+</svg>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" font-family="'Microsoft YaHei','PingFang SC','Segoe UI',Arial,sans-serif">
+<rect width="1600" height="1080" fill="#ffffff"/>
+<text x="40" y="46" font-size="24" font-weight="bold" fill="#0b1220" text-anchor="start">全局数据库关系概览 · 39 张表 / 10 个业务域</text>
+<text x="40" y="72" font-size="13" font-weight="normal" fill="#64748b" text-anchor="start">椭圆为业务域，含该域全部表名；连线表示该域通过外键引用 sys_user。完整外键共 70 个，详见 table-catalog.md</text>
+<text x="1560" y="46" font-size="12" font-weight="normal" fill="#94a3b8" text-anchor="end">information_schema 实测</text>
+<line x1="40" y1="88" x2="1560" y2="88" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="640" y="118" width="320" height="74" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.6"/>
+<rect x="640" y="118" width="5" height="74" rx="2.5" fill="#475569"/>
+<text x="800" y="146" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">账号与权限域（4）</text>
+<text x="800" y="170" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle">sys_role · sys_user</text>
+<text x="800" y="188" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle">sys_permission · sys_role_permission</text>
+<line x1="800" y1="192" x2="800" y2="330" stroke="#94a3b8" stroke-width="2"/>
+<line x1="210" y1="330" x2="1470" y2="330" stroke="#94a3b8" stroke-width="2"/>
+<rect x="60" y="380" width="320" height="150" rx="8" fill="#fff" stroke="#d97706" stroke-width="1.6"/>
+<rect x="60" y="380" width="320" height="34" rx="8" fill="#d97706"/>
+<rect x="60" y="404" width="320" height="10" fill="#d97706"/>
+<text x="220" y="402" font-size="13.5" font-weight="bold" fill="#fff" text-anchor="middle">基础资源域（4）</text>
+<text x="76" y="438" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">sys_config</text>
+<text x="76" y="458" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">building · room · seat</text>
+<line x1="220" y1="330" x2="220" y2="380" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4"/>
+<polygon points="220,380 215,372 225,372" fill="#94a3b8"/>
+<rect x="420" y="380" width="320" height="150" rx="8" fill="#fff" stroke="#2f6fed" stroke-width="1.6"/>
+<rect x="420" y="380" width="320" height="34" rx="8" fill="#2f6fed"/>
+<rect x="420" y="404" width="320" height="10" fill="#2f6fed"/>
+<text x="580" y="402" font-size="13.5" font-weight="bold" fill="#fff" text-anchor="middle">座位预约域（4）</text>
+<text x="436" y="438" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">seat_reservation</text>
+<text x="436" y="458" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">seat_occupation · seat_user_slot</text>
+<text x="436" y="478" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">seat_reservation_log</text>
+<line x1="580" y1="330" x2="580" y2="380" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4"/>
+<polygon points="580,380 575,372 585,372" fill="#94a3b8"/>
+<rect x="780" y="370" width="320" height="150" rx="8" fill="#fff" stroke="#16a34a" stroke-width="1.6"/>
+<rect x="780" y="370" width="320" height="34" rx="8" fill="#16a34a"/>
+<rect x="780" y="394" width="320" height="10" fill="#16a34a"/>
+<text x="940" y="392" font-size="13.5" font-weight="bold" fill="#fff" text-anchor="middle">课堂签到域（8）</text>
+<text x="796" y="428" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">course · course_class</text>
+<text x="796" y="448" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">course_class_student · course_session</text>
+<text x="796" y="468" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">attendance_task · attendance_record</text>
+<text x="796" y="488" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">attendance_leave · attendance_makeup</text>
+<line x1="940" y1="330" x2="940" y2="370" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4"/>
+<polygon points="940,370 935,362 945,362" fill="#94a3b8"/>
+<rect x="1140" y="390" width="320" height="150" rx="8" fill="#fff" stroke="#d97706" stroke-width="1.6"/>
+<rect x="1140" y="390" width="320" height="34" rx="8" fill="#d97706"/>
+<rect x="1140" y="414" width="320" height="10" fill="#d97706"/>
+<text x="1300" y="412" font-size="13.5" font-weight="bold" fill="#fff" text-anchor="middle">教室预约域（2）</text>
+<text x="1156" y="448" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">room_reservation</text>
+<text x="1156" y="468" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">room_occupation</text>
+<line x1="1300" y1="330" x2="1300" y2="390" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4"/>
+<polygon points="1300,390 1295,382 1305,382" fill="#94a3b8"/>
+<rect x="60" y="600" width="320" height="150" rx="8" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="60" y="600" width="320" height="34" rx="8" fill="#7c3aed"/>
+<rect x="60" y="624" width="320" height="10" fill="#7c3aed"/>
+<text x="220" y="622" font-size="13.5" font-weight="bold" fill="#fff" text-anchor="middle">学习活动域（5）</text>
+<text x="76" y="658" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">activity · activity_enrollment</text>
+<text x="76" y="678" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">activity_sign_task</text>
+<text x="76" y="698" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">activity_sign_record</text>
+<text x="76" y="718" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">activity_feedback</text>
+<line x1="220" y1="330" x2="220" y2="600" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4"/>
+<polygon points="220,600 215,592 225,592" fill="#94a3b8"/>
+<rect x="420" y="600" width="320" height="150" rx="8" fill="#fff" stroke="#0e7490" stroke-width="1.6"/>
+<rect x="420" y="600" width="320" height="34" rx="8" fill="#0e7490"/>
+<rect x="420" y="624" width="320" height="10" fill="#0e7490"/>
+<text x="580" y="622" font-size="13.5" font-weight="bold" fill="#fff" text-anchor="middle">设备借还域（3）</text>
+<text x="436" y="658" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">equipment</text>
+<text x="436" y="678" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">equipment_borrow</text>
+<text x="436" y="698" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">equipment_stock_log</text>
+<line x1="580" y1="330" x2="580" y2="600" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4"/>
+<polygon points="580,600 575,592 585,592" fill="#94a3b8"/>
+<rect x="780" y="600" width="320" height="150" rx="8" fill="#fff" stroke="#dc2626" stroke-width="1.6"/>
+<rect x="780" y="600" width="320" height="34" rx="8" fill="#dc2626"/>
+<rect x="780" y="624" width="320" height="10" fill="#dc2626"/>
+<text x="940" y="622" font-size="13.5" font-weight="bold" fill="#fff" text-anchor="middle">信用管理域（3）</text>
+<text x="796" y="658" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">credit_event</text>
+<text x="796" y="678" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">credit_action</text>
+<text x="796" y="698" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">credit_appeal</text>
+<line x1="940" y1="330" x2="940" y2="600" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4"/>
+<polygon points="940,600 935,592 945,592" fill="#94a3b8"/>
+<rect x="1140" y="600" width="320" height="150" rx="8" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<rect x="1140" y="600" width="320" height="34" rx="8" fill="#475569"/>
+<rect x="1140" y="624" width="320" height="10" fill="#475569"/>
+<text x="1300" y="622" font-size="13.5" font-weight="bold" fill="#fff" text-anchor="middle">报修管理域（3）</text>
+<text x="1156" y="658" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">repair_ticket</text>
+<text x="1156" y="678" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">repair_attachment</text>
+<text x="1156" y="698" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">repair_progress</text>
+<line x1="1300" y1="330" x2="1300" y2="600" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4"/>
+<polygon points="1300,600 1295,592 1305,592" fill="#94a3b8"/>
+<rect x="60" y="820" width="320" height="150" rx="8" fill="#fff" stroke="#0891b2" stroke-width="1.6"/>
+<rect x="60" y="820" width="320" height="34" rx="8" fill="#0891b2"/>
+<rect x="60" y="844" width="320" height="10" fill="#0891b2"/>
+<text x="220" y="842" font-size="13.5" font-weight="bold" fill="#fff" text-anchor="middle">通知与审计域（3）</text>
+<text x="76" y="878" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">notification</text>
+<text x="76" y="898" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">announcement</text>
+<text x="76" y="918" font-size="11" font-weight="normal" fill="#334155" text-anchor="start">operation_log</text>
+<line x1="220" y1="330" x2="220" y2="820" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4"/>
+<polygon points="220,820 215,812 225,812" fill="#94a3b8"/>
+<rect x="420" y="800" width="1120" height="103" rx="6" fill="#f8fafc" stroke="#dbe4ee" stroke-width="1"/>
+<text x="432" y="822" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">域间关系：</text>
+<text x="432" y="839" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">1. 账号与权限域 sys_user 被其余 9 个域引用（course.teacher_id、seat_reservation.user_id、equipment_borrow.applicant_id 等），是全局主体。</text>
+<text x="432" y="856" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">2. 基础资源域 room / seat 被座位、课堂、教室、活动、报修引用；room_occupation 由课堂、教室、活动三类来源共享。</text>
+<text x="432" y="873" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">3. 信用域通过 source_type + source_id 逻辑指向座位预约与设备借用，无物理外键；报修 target_id 同样为多态逻辑引用。</text>
+<text x="432" y="890" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">4. 通知与审计域由各业务写入；sys_permission / sys_role_permission 已建表但当前鉴权使用硬编码角色，未参与运行时判定。</text>
+<rect x="60" y="1000" width="1480" height="52" rx="6" fill="#f8fafc" stroke="#dbe4ee" stroke-width="1"/>
+<text x="72" y="1022" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">合计：4 + 4 + 4 + 8 + 2 + 5 + 3 + 3 + 3 + 3 = 39 张表；294 个字段；70 个物理外键；23 组唯一约束；全部 InnoDB + utf8mb4。</text>
+<text x="72" y="1039" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">未使用表说明：sys_permission、sys_role_permission（权限点预置，未接入鉴权）、repair_attachment（报修图片未实现）共 3 张。</text>
+</svg>

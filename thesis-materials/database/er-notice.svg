@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920" font-family="'Microsoft YaHei','PingFang SC','Segoe UI',Arial,sans-serif">
+<rect width="1400" height="920" fill="#ffffff"/>
+<text x="40" y="46" font-size="24" font-weight="bold" fill="#0b1220" text-anchor="start">ER 图 · 通知与审计域</text>
+<text x="40" y="72" font-size="13" font-weight="normal" fill="#64748b" text-anchor="start">个人通知与公告均按用户维度存储，操作日志记录审核、补签、信用变更等关键动作</text>
+<text x="1360" y="46" font-size="12" font-weight="normal" fill="#94a3b8" text-anchor="end">依据 information_schema 实际外键</text>
+<line x1="40" y1="88" x2="1360" y2="88" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="60" y="100" width="64" height="20" rx="10" fill="#fff7e6" stroke="#f0c36d" stroke-width="1"/>
+<text x="92" y="114" font-size="10" font-weight="bold" fill="#a16207" text-anchor="middle">PK 主键</text>
+<rect x="134" y="100" width="64" height="20" rx="10" fill="#eef4ff" stroke="#a9c2ff" stroke-width="1"/>
+<text x="166" y="114" font-size="10" font-weight="bold" fill="#1d4ed8" text-anchor="middle">FK 外键</text>
+<line x1="214" y1="110" x2="274" y2="110" stroke="#64748b" stroke-width="2"/>
+<text x="280" y="114" font-size="10.5" font-weight="normal" fill="#64748b" text-anchor="start">物理外键关系</text>
+<line x1="374" y1="110" x2="434" y2="110" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="440" y="114" font-size="10.5" font-weight="normal" fill="#64748b" text-anchor="start">逻辑引用（无物理外键）</text>
+<rect x="60" y="160" width="250" height="152" rx="6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<rect x="60" y="160" width="250" height="30" rx="6" fill="#2f6fed"/>
+<rect x="60" y="182" width="250" height="8" fill="#2f6fed"/>
+<text x="185" y="180" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">sys_user</text>
+<rect x="68" y="193" width="30" height="16" rx="8" fill="#fff7e6" stroke="#f0c36d" stroke-width="1"/>
+<text x="83" y="205" font-size="9" font-weight="bold" fill="#a16207" text-anchor="middle">PK</text>
+<text x="104" y="205" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">id</text>
+<rect x="68" y="212" width="30" height="16" rx="8" fill="#eef4ff" stroke="#a9c2ff" stroke-width="1"/>
+<text x="83" y="224" font-size="9" font-weight="bold" fill="#1d4ed8" text-anchor="middle">FK</text>
+<text x="104" y="224" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">role_id</text>
+<text x="104" y="243" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">username</text>
+<text x="104" y="262" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">real_name</text>
+<text x="104" y="281" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">user_no</text>
+<text x="104" y="300" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">status</text>
+<rect x="480" y="120" width="340" height="171" rx="6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<rect x="480" y="120" width="340" height="30" rx="6" fill="#2f6fed"/>
+<rect x="480" y="142" width="340" height="8" fill="#2f6fed"/>
+<text x="650" y="140" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">notification</text>
+<rect x="488" y="153" width="30" height="16" rx="8" fill="#fff7e6" stroke="#f0c36d" stroke-width="1"/>
+<text x="503" y="165" font-size="9" font-weight="bold" fill="#a16207" text-anchor="middle">PK</text>
+<text x="524" y="165" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">id</text>
+<rect x="488" y="172" width="30" height="16" rx="8" fill="#eef4ff" stroke="#a9c2ff" stroke-width="1"/>
+<text x="503" y="184" font-size="9" font-weight="bold" fill="#1d4ed8" text-anchor="middle">FK</text>
+<text x="524" y="184" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">user_id</text>
+<text x="524" y="203" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">category</text>
+<text x="524" y="222" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">title / content</text>
+<text x="524" y="241" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">biz_type / biz_id（逻辑）</text>
+<text x="524" y="260" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">read_flag</text>
+<text x="524" y="279" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">created_at</text>
+<rect x="480" y="400" width="340" height="133" rx="6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<rect x="480" y="400" width="340" height="30" rx="6" fill="#2f6fed"/>
+<rect x="480" y="422" width="340" height="8" fill="#2f6fed"/>
+<text x="650" y="420" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">announcement</text>
+<rect x="488" y="433" width="30" height="16" rx="8" fill="#fff7e6" stroke="#f0c36d" stroke-width="1"/>
+<text x="503" y="445" font-size="9" font-weight="bold" fill="#a16207" text-anchor="middle">PK</text>
+<text x="524" y="445" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">id</text>
+<rect x="488" y="452" width="30" height="16" rx="8" fill="#eef4ff" stroke="#a9c2ff" stroke-width="1"/>
+<text x="503" y="464" font-size="9" font-weight="bold" fill="#1d4ed8" text-anchor="middle">FK</text>
+<text x="524" y="464" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">publisher_id</text>
+<text x="524" y="483" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">title / content</text>
+<text x="524" y="502" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">status</text>
+<text x="524" y="521" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">publish_time</text>
+<rect x="480" y="650" width="340" height="152" rx="6" fill="#fff" stroke="#16a34a" stroke-width="1.8"/>
+<rect x="480" y="650" width="340" height="30" rx="6" fill="#16a34a"/>
+<rect x="480" y="672" width="340" height="8" fill="#16a34a"/>
+<text x="650" y="670" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">operation_log</text>
+<rect x="488" y="683" width="30" height="16" rx="8" fill="#fff7e6" stroke="#f0c36d" stroke-width="1"/>
+<text x="503" y="695" font-size="9" font-weight="bold" fill="#a16207" text-anchor="middle">PK</text>
+<text x="524" y="695" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">id</text>
+<rect x="488" y="702" width="30" height="16" rx="8" fill="#eef4ff" stroke="#a9c2ff" stroke-width="1"/>
+<text x="503" y="714" font-size="9" font-weight="bold" fill="#1d4ed8" text-anchor="middle">FK</text>
+<text x="524" y="714" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">operator_id</text>
+<text x="524" y="733" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">action</text>
+<text x="524" y="752" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">biz_type / biz_id</text>
+<text x="524" y="771" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">detail</text>
+<text x="524" y="790" font-size="11.5" font-weight="normal" fill="#0f172a" text-anchor="start">created_at</text>
+<line x1="310" y1="236" x2="480" y2="205.5" stroke="#64748b" stroke-width="1.8"/>
+<polygon points="480.0,205.5 473.4,211.6 471.7,202.1" fill="#64748b"/>
+<text x="400" y="180" font-size="10.5" font-weight="normal" fill="#64748b" text-anchor="middle">1:N（fk_notice_user CASCADE）</text>
+<line x1="310" y1="236" x2="480" y2="466.5" stroke="#64748b" stroke-width="1.8"/>
+<polygon points="480.0,466.5 471.6,463.2 479.4,457.5" fill="#64748b"/>
+<text x="400" y="450" font-size="10.5" font-weight="normal" fill="#64748b" text-anchor="middle">publisher 1:N</text>
+<polyline points="310,236 400,236 400,700 480,700 480,726" fill="none" stroke="#64748b" stroke-width="1.8"/>
+<polygon points="480.0,726.0 475.2,718.4 484.8,718.4" fill="#64748b"/>
+<text x="405" y="640" font-size="10.5" font-weight="normal" fill="#64748b" text-anchor="middle">operator 1:N</text>
+<rect x="60" y="820" width="1280" height="86" rx="6" fill="#f8fafc" stroke="#dbe4ee" stroke-width="1"/>
+<text x="72" y="842" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">notification.category：AUDIT / CHECKIN / RESERVATION / REPAIR / ACTIVITY / CREDIT；read_flag 0 未读、1 已读。</text>
+<text x="72" y="859" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">业务通知已接入：教室预约审核、设备借用审核、报修受理与完成，与业务状态更新在同一事务内写入，按业务事件幂等。</text>
+<text x="72" y="876" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">announcement.status：DRAFT → PUBLISHED → WITHDRAWN；发布与下架使用条件更新，并发下只有一个请求成功。</text>
+<text x="72" y="893" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">notification.biz_type / biz_id 与 operation_log.biz_type / biz_id 均为逻辑引用，不建物理外键。</text>
+</svg>

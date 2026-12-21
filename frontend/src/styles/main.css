@@ -1,0 +1,473 @@
+/* ==========================================================================
+   校园学习空间服务平台 —— 全局样式与设计变量
+   配色：科技蓝为主色，青蓝/紫色为辅助，橙/绿/红只承担语义状态。
+   所有颜色、圆角、阴影、渐变统一从本文件的变量取值，禁止在组件里重复写色值。
+   ========================================================================== */
+
+:root {
+  /* ---------- 品牌主色（蓝） ---------- */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-dark: #1e40af;
+  --color-primary-soft: #eaf1fd;
+  --color-primary-line: #c9dafb;
+
+  /* ---------- 辅助色（青蓝 / 紫） ---------- */
+  --color-accent: #06b6d4;
+  --color-accent-soft: #e2f8fc;
+  --color-accent-line: #b3ebf5;
+  --color-violet: #8b5cf6;
+  --color-violet-soft: #f2ecfe;
+  --color-violet-line: #ddcdfb;
+
+  /* ---------- 语义状态色：含义固定，不允许为了美观互换 ---------- */
+  --color-success: #10b981;
+  --color-success-soft: #e5f8f0;
+  --color-success-line: #a9e7d2;
+  --color-warning: #f59e0b;
+  --color-warning-soft: #fef3e2;
+  --color-warning-line: #fadfaf;
+  --color-danger: #dc2626;
+  --color-danger-soft: #fdecec;
+  --color-danger-line: #f6c3c3;
+  --color-info: #2563eb;
+  --color-info-soft: #eaf1fd;
+  --color-info-line: #c9dafb;
+
+  /* ---------- 页面底色与表面 ---------- */
+  --color-bg: #f3f7fc;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f7fafe;
+  --color-sidebar: #142c52;
+  --color-sidebar-deep: #0e2140;
+
+  /* ---------- 文字 ---------- */
+  --color-heading: #0f172a;
+  --color-text: #0f172a;
+  --color-text-weak: #475569;
+  --color-text-muted: #64748b;
+  --color-on-primary: #ffffff;
+
+  /* ---------- 边框 ---------- */
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  /* ---------- 圆角 ---------- */
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* ---------- 阴影 ---------- */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 12px 28px rgba(15, 23, 42, 0.09);
+  --shadow-brand: 0 12px 28px rgba(37, 99, 235, 0.18);
+
+  /* ---------- 渐变 ---------- */
+  --gradient-brand: linear-gradient(135deg, #2563eb 0%, #06b6d4 100%);
+  --gradient-nav: linear-gradient(120deg, #142c52 0%, #1a3a68 55%, #142c52 100%);
+  --gradient-hero: linear-gradient(120deg, #eaf2ff 0%, #f3fbfe 55%, #eef1ff 100%);
+  --gradient-page:
+    radial-gradient(900px 420px at 6% -12%, rgba(37, 99, 235, 0.1), transparent 60%),
+    radial-gradient(760px 380px at 100% 0%, rgba(6, 182, 212, 0.1), transparent 55%);
+
+  /* ---------- 八大业务模块辅助色（只用于入口图标、局部底纹、标题装饰） ----------
+     每个模块三档：- 主色用于描边/装饰，-soft 用于底纹，-ink 用于图标文字保证对比度 */
+  --module-repair: #f59e0b; /* 设施报修 */
+  --module-repair-soft: #fef3e2;
+  --module-repair-line: #fadfaf;
+  --module-repair-ink: #b45309;
+  --module-credit: #8b5cf6; /* 信用管理 */
+  --module-credit-soft: #f2ecfe;
+  --module-credit-line: #ddcdfb;
+  --module-credit-ink: #6d28d9;
+  --module-equipment: #06b6d4; /* 设备借还 */
+  --module-equipment-soft: #e2f8fc;
+  --module-equipment-line: #b3ebf5;
+  --module-equipment-ink: #0e7490;
+  --module-room: #2563eb; /* 教室预约与占用 */
+  --module-room-soft: #eaf1fd;
+  --module-room-line: #c9dafb;
+  --module-room-ink: #1d4ed8;
+  --module-seat: #0ea5e9; /* 自习座位预约 */
+  --module-seat-soft: #e6f5fe;
+  --module-seat-line: #b9e3f8;
+  --module-seat-ink: #0369a1;
+  --module-activity: #ec4899; /* 学习活动 */
+  --module-activity-soft: #fdecf5;
+  --module-activity-line: #f8c6df;
+  --module-activity-ink: #be185d;
+  --module-attendance: #10b981; /* 课堂扫码签到 */
+  --module-attendance-soft: #e5f8f0;
+  --module-attendance-line: #a9e7d2;
+  --module-attendance-ink: #047857;
+  --module-notice: #6366f1; /* 通知与公告 */
+  --module-notice-soft: #eceefe;
+  --module-notice-line: #cdd2fb;
+  --module-notice-ink: #4338ca;
+  --module-stats: #14b8a6; /* 数据统计 */
+  --module-stats-soft: #e4f8f5;
+  --module-stats-line: #b0e8e1;
+  --module-stats-ink: #0f766e;
+
+  /* ---------- 状态标签 / 表格 / 弹窗统一取值 ---------- */
+  --tag-radius: var(--radius-pill);
+  --table-header-bg: var(--color-surface-muted);
+  --table-row-hover: var(--color-primary-soft);
+  --overlay-bg: rgba(15, 23, 42, 0.45);
+  --dialog-radius: var(--radius-lg);
+  --dialog-shadow: 0 24px 60px rgba(15, 23, 42, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Microsoft YaHei', sans-serif;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  background-image: var(--gradient-page);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(37, 99, 235, 0.16);
+  color: var(--color-heading);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* 输入控件统一底色、边框与聚焦态；复选框与单选框不参与 */
+input:not([type='checkbox']):not([type='radio']),
+select,
+textarea {
+  font-family: inherit;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-text-muted);
+}
+
+input:not([type='checkbox']):not([type='radio']):focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+/* ==========================================================================
+   通用页面骨架：登录页以外的各端页面共用
+   ========================================================================== */
+
+.app-page {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* 首页顶部欢迎区：低对比蓝青渐变 + 轻装饰，不抢正文可读性 */
+.page-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 26px 28px;
+  border: 1px solid var(--color-primary-line);
+  border-radius: var(--radius-lg);
+  background-image: radial-gradient(420px 240px at 94% -30%, rgba(6, 182, 212, 0.22), transparent 70%),
+    var(--gradient-hero);
+  box-shadow: var(--shadow-xs);
+}
+
+.page-hero::after {
+  content: '';
+  position: absolute;
+  top: -86px;
+  right: -54px;
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+  border: 18px solid rgba(37, 99, 235, 0.07);
+  pointer-events: none;
+}
+
+.page-hero__eyebrow {
+  margin: 0 0 8px;
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+}
+
+.page-hero h1 {
+  position: relative;
+  margin: 0 0 8px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-heading);
+}
+
+.page-hero__desc {
+  position: relative;
+  margin: 0;
+  color: var(--color-text-weak);
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+/* 业务模块入口：辅助色只作用在图标、底纹与边框，标题正文保持中性色保证对比度 */
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(268px, 1fr));
+  gap: 16px;
+}
+
+.module-card {
+  --module-color: var(--color-primary);
+  --module-soft: var(--color-primary-soft);
+  --module-line: var(--color-primary-line);
+  --module-ink: var(--color-primary-dark);
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background-image: linear-gradient(150deg, var(--module-soft) 0%, var(--color-surface) 58%);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  text-decoration: none;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.module-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--module-line);
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.12);
+}
+
+.module-card:active {
+  transform: translateY(-1px);
+}
+
+.module-card__icon {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--module-line);
+  background: var(--module-soft);
+  color: var(--module-ink);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.module-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-right: 14px;
+}
+
+.module-card__title {
+  color: var(--color-heading);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.module-card__desc {
+  color: var(--color-text-weak);
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+.module-card__arrow {
+  position: absolute;
+  top: 18px;
+  right: 16px;
+  color: var(--module-color);
+  font-size: 14px;
+  line-height: 1;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.module-card:hover .module-card__arrow {
+  opacity: 0.9;
+  transform: translateX(0);
+}
+
+/* 模块辅色映射：只覆盖变量，样式规则单一来源 */
+.module-card[data-module='repair'] {
+  --module-color: var(--module-repair);
+  --module-soft: var(--module-repair-soft);
+  --module-line: var(--module-repair-line);
+  --module-ink: var(--module-repair-ink);
+}
+
+.module-card[data-module='credit'] {
+  --module-color: var(--module-credit);
+  --module-soft: var(--module-credit-soft);
+  --module-line: var(--module-credit-line);
+  --module-ink: var(--module-credit-ink);
+}
+
+.module-card[data-module='equipment'] {
+  --module-color: var(--module-equipment);
+  --module-soft: var(--module-equipment-soft);
+  --module-line: var(--module-equipment-line);
+  --module-ink: var(--module-equipment-ink);
+}
+
+.module-card[data-module='room'] {
+  --module-color: var(--module-room);
+  --module-soft: var(--module-room-soft);
+  --module-line: var(--module-room-line);
+  --module-ink: var(--module-room-ink);
+}
+
+.module-card[data-module='seat'] {
+  --module-color: var(--module-seat);
+  --module-soft: var(--module-seat-soft);
+  --module-line: var(--module-seat-line);
+  --module-ink: var(--module-seat-ink);
+}
+
+.module-card[data-module='activity'] {
+  --module-color: var(--module-activity);
+  --module-soft: var(--module-activity-soft);
+  --module-line: var(--module-activity-line);
+  --module-ink: var(--module-activity-ink);
+}
+
+.module-card[data-module='attendance'] {
+  --module-color: var(--module-attendance);
+  --module-soft: var(--module-attendance-soft);
+  --module-line: var(--module-attendance-line);
+  --module-ink: var(--module-attendance-ink);
+}
+
+.module-card[data-module='notice'] {
+  --module-color: var(--module-notice);
+  --module-soft: var(--module-notice-soft);
+  --module-line: var(--module-notice-line);
+  --module-ink: var(--module-notice-ink);
+}
+
+.module-card[data-module='stats'] {
+  --module-color: var(--module-stats);
+  --module-soft: var(--module-stats-soft);
+  --module-line: var(--module-stats-line);
+  --module-ink: var(--module-stats-ink);
+}
+
+/* 账号信息卡 */
+.meta-card {
+  padding: 18px 20px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-xs);
+}
+
+.meta-card__title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+  color: var(--color-heading);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.meta-card__title::before {
+  content: '';
+  width: 4px;
+  height: 14px;
+  border-radius: 2px;
+  background-image: var(--gradient-brand);
+}
+
+.meta-list {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 10px 16px;
+  margin: 0;
+  font-size: 13.5px;
+}
+
+.meta-list dt {
+  color: var(--color-text-muted);
+}
+
+.meta-list dd {
+  margin: 0;
+  color: var(--color-text);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  .page-hero {
+    padding: 20px 18px;
+  }
+
+  .page-hero::after {
+    top: -110px;
+    right: -80px;
+  }
+
+  .page-hero h1 {
+    font-size: 20px;
+  }
+
+  .module-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .module-card {
+    padding: 16px;
+  }
+
+  .meta-card {
+    padding: 16px;
+  }
+}
